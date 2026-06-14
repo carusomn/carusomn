@@ -1,0 +1,9 @@
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Datos (Opcional: si los archivos CSV son muy pesados, descomenta la siguiente línea)
+data/raw/
