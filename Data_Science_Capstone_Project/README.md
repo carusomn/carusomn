@@ -39,4 +39,4 @@ The repository is intended to contain the notebooks for API collection, web scra
 
 **Mauro Nicolas Caruso**
 
-IBM Data Science Capstone ProjectV
+IBM Data Science Capstone Project
